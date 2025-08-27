@@ -1,0 +1,21 @@
+object_id,object_name,category
+FST-1,Final şurup tankı 1,tank
+FST-2,Final şurup tankı 2,tank
+FST-3,Final şurup tankı 3,tank
+FST-4,Final şurup tankı 4,tank
+FST-5,Final şurup tankı 5,tank
+FST-6,Final şurup tankı 6,tank
+FST-7,Final şurup tankı 7,tank
+FST-8,Final şurup tankı 8,tank
+FST-9,Final şurup tankı 9,tank
+FST-10,Final şurup tankı 10,tank
+BST-1,Basit şeker tankı 1,tank
+BST-2,Basit şeker tankı 2,tank
+BAT-1,Batch 1,batch
+BAT-2,Batch 2,batch
+MIT-1,Miteco,system
+HAT-1,Hat 1 pom hattı,line
+HAT-2,Hat 2 pom hattı,line
+HAT-3,Hat 3 pom hattı,line
+HAT-4,Hat 4 pom hattı,line
+HAT-5,Hat 5 pom hattı,line

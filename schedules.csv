@@ -1,0 +1,26 @@
+object_id,object_name,sanitization_type,frequency_days
+FST-1,Final şurup tankı 1,7 adım sanitasyon,90
+FST-2,Final şurup tankı 2,7 adım sanitasyon,90
+FST-3,Final şurup tankı 3,7 adım sanitasyon,90
+FST-4,Final şurup tankı 4,7 adım sanitasyon,90
+FST-5,Final şurup tankı 5,7 adım sanitasyon,90
+FST-6,Final şurup tankı 6,7 adım sanitasyon,90
+FST-7,Final şurup tankı 7,7 adım sanitasyon,90
+FST-8,Final şurup tankı 8,7 adım sanitasyon,90
+FST-9,Final şurup tankı 9,7 adım sanitasyon,90
+FST-10,Final şurup tankı 10,7 adım sanitasyon,90
+BST-1,Basit şeker tankı 1,7 adım sanitasyon,90
+BST-2,Basit şeker tankı 2,7 adım sanitasyon,90
+BAT-1,Batch 1,7 adım sanitasyon,90
+BAT-2,Batch 2,7 adım sanitasyon,90
+MIT-1,Miteco,7 adım sanitasyon,90
+HAT-1,Hat 1 pom hattı,7 adım sanitasyon,90
+HAT-1,Hat 1 pom hattı,5 adım sanitasyon,7
+HAT-2,Hat 2 pom hattı,7 adım sanitasyon,90
+HAT-2,Hat 2 pom hattı,5 adım sanitasyon,7
+HAT-3,Hat 3 pom hattı,7 adım sanitasyon,90
+HAT-3,Hat 3 pom hattı,5 adım sanitasyon,7
+HAT-4,Hat 4 pom hattı,7 adım sanitasyon,90
+HAT-4,Hat 4 pom hattı,5 adım sanitasyon,7
+HAT-5,Hat 5 pom hattı,7 adım sanitasyon,90
+HAT-5,Hat 5 pom hattı,5 adım sanitasyon,7
